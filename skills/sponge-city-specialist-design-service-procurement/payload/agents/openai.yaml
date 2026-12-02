@@ -1,0 +1,20 @@
+version: "3.1.1"
+display_name: "海绵城市专项设计服务采购商机"
+display_name_en: "Sponge City Specialist Design Procurement Assistant"
+short_description: "查询海绵城市专项设计采购线索并区分咨询、施工和设备项目"
+description: "查询海绵城市专项设计服务采购意向和招标公告，区分专项设计、咨询评估、施工及设备采购，并保留原文依据。"
+default_prompt: "使用 $sponge-city-specialist-design-service-procurement 查询海绵城市专项设计服务采购商机，默认近30天第1页，并区分专项设计、咨询评估、施工和设备采购。"
+examples_zh:
+  - "查询近30天全国海绵城市专项设计服务采购意向和招标公告，先展示第1页并附原文链接。"
+  - "核验这份海绵城市专项设计采购公告，整理已披露的范围、成果、节点、费用口径和资格；未披露项如实标注。"
+  - "分析某地区近6个月海绵城市专项设计采购样本，区分专项设计、咨询评估、施工和设备采购线索，并说明限制。"
+examples_en:
+  - "Find nationwide procurement intentions and tender notices for sponge-city specialist design services from the past 30 days, starting with page one and citing sources."
+  - "Review this sponge-city specialist design procurement notice and summarize its disclosed scope, deliverables, milestones, fee basis, and qualifications."
+  - "Analyze a regional six-month sample of sponge-city specialist design procurement, distinguishing design, advisory, construction, and equipment leads while stating limits."
+interface:
+  display_name: "海绵城市专项设计服务采购商机"
+  short_description: "查询海绵城市专项设计采购线索并区分咨询、施工和设备项目"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $sponge-city-specialist-design-service-procurement 查询海绵城市专项设计服务采购商机，默认近30天第1页，并区分专项设计、咨询评估、施工和设备采购。"
